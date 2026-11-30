@@ -19,10 +19,8 @@ class FoodApp:
 
             if foodType == "Burger":
                 item = factory.createBurger(5, 800, "Burger")
-
-            if foodType == "Pizza":
-                item = factory.createPizza(5, 450, "Pizza")
-
+            elif foodType == "Pizza":
+                item = factory.createPizza(5, 450, "Small", "Pizza")
             else:
                 raise ValueError("Unknown Product")
 
@@ -41,3 +39,14 @@ class FoodApp:
             )
 
         return result
+
+FoodAppExample = FoodApp()
+order = FoodAppExample.makeOrder(
+    [
+        "Veg_Burger",
+        "NonVeg_Pizza"
+    ]
+)
+
+descr = FoodAppExample.getOrderDescription(order)
+print(descr)

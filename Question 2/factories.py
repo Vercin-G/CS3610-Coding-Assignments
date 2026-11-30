@@ -13,23 +13,23 @@ class ProductFactory(ABC):
 
 class NonVegProductFactory(ProductFactory):
     def createBurger(self, p, c, d) -> NonVegBurger:
-        return NonVegBurger(self, p, c, d)
+        return NonVegBurger(p, c, d)
 
     def createPizza(self, p, c, s, d) -> NonVegPizza:
-        return NonVegPizza(self, p, c, s, d)
+        return NonVegPizza(p, c, s, d)
 
     def createNoodles(self, p, c, d) -> NonVegNoodles:
-        return NonVegNoodles(self, p, c, d)
+        return NonVegNoodles(p, c, d)
 
     def createCutlet(self, p, c, d) -> NonVegCutlet:
-        return NonVegCutlet(self, p, c, d)
+        return NonVegCutlet(p, c, d)
 
 class VegProductFactory(ProductFactory):
     def createBurger(self, p, c, d) -> VegBurger:
-        return VegBurger(self, p, c, d)
+        return VegBurger(p, c, d)
 
     def createPizza(self, p, c, s, d) -> VegPizza:
-        return VegPizza(self, p, c, s, d)
+        return VegPizza(p, c, s, d)
 
     def createNoodles(self, p, c, d) -> VegNoodles:
-        return VegNoodles(self, p, c, d)
+        return VegNoodles(p, c, d)

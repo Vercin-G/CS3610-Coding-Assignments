@@ -3,10 +3,10 @@ from abstractfoods import Burger, Pizza, Noodles, Cutlet
 
 class NonVegPizza(Pizza):
     def __init__(self, price, cals, size, descr):
-        self.__price = price
-        self.__calories = cals
-        self.__size = size
-        self.__descr = descr
+        self._price = price
+        self._calories = cals
+        self._size = size
+        self._descr = descr
 
 
 class VegPizza(Pizza):
